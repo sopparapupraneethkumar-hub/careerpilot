@@ -1,0 +1,1 @@
+# CareerPilot Django configuration package

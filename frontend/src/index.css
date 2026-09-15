@@ -1,0 +1,252 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: #0e100f;
+    color: #f4f2eb;
+    font-family: 'Plus Jakarta Sans', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.025em;
+    font-weight: 700;
+  }
+
+  /* Vibrant Light Emerald Brand Logo & Primary Elements */
+  .cp-logo {
+    background: linear-gradient(135deg, #34d399 0%, #10b981 50%, #059669 100%) !important;
+    color: #ffffff !important;
+    font-weight: 900 !important;
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.35) !important;
+  }
+  .cp-logo * {
+    color: #ffffff !important;
+  }
+
+  .btn-brand-primary {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    color: #ffffff !important;
+  }
+  .btn-brand-primary:hover {
+    background: linear-gradient(135deg, #34d399 0%, #10b981 100%) !important;
+  }
+  .btn-brand-primary * {
+    color: #ffffff !important;
+  }
+
+  /* =========================================================================
+     LIGHT THEME HIGH-CONTRAST ENGINE
+     ========================================================================= */
+  html.light body {
+    background-color: #f8fafc !important;
+    color: #0f172a !important;
+  }
+
+  html.light h1, html.light h2, html.light h3, html.light h4, html.light h5, html.light h6 {
+    color: #0f172a !important;
+  }
+
+  /* Structural Containers */
+  html.light header,
+  html.light nav,
+  html.light aside,
+  html.light [class*="bg-[#111311]"],
+  html.light [class*="bg-[#141614]"],
+  html.light [class*="bg-[#0e100f]"],
+  html.light [class*="bg-[#181a18]"] {
+    background-color: #ffffff !important;
+    border-color: #e2e8f0 !important;
+  }
+
+  /* Sub-cards, input boxes, detail panels */
+  html.light [class*="bg-stone-950"],
+  html.light [class*="bg-stone-900"],
+  html.light [class*="bg-stone-800"] {
+    background-color: #f8fafc !important;
+    border-color: #e2e8f0 !important;
+    color: #1e293b !important;
+  }
+
+  /* Brand and Accent Banners */
+  html.light [class*="bg-brand-950"],
+  html.light [class*="bg-brand-900"] {
+    background-color: #ecfdf5 !important;
+    border-color: #a7f3d0 !important;
+    color: #065f46 !important;
+  }
+
+  /* Universal Border High-Contrast Overrides */
+  html.light [class*="border-stone-800"],
+  html.light [class*="border-stone-700"],
+  html.light [class*="border-stone-900"] {
+    border-color: #e2e8f0 !important;
+  }
+
+  /* Text Colors */
+  html.light [class*="text-white"],
+  html.light [class*="text-stone-100"],
+  html.light [class*="text-stone-200"] {
+    color: #0f172a !important;
+  }
+
+  html.light [class*="text-stone-300"],
+  html.light [class*="text-stone-400"] {
+    color: #334155 !important;
+  }
+
+  html.light [class*="text-stone-500"],
+  html.light [class*="text-stone-600"] {
+    color: #64748b !important;
+  }
+
+  html.light [class*="text-brand-300"],
+  html.light [class*="text-brand-400"] {
+    color: #047857 !important;
+  }
+
+  /* Chips, Badges & Pills */
+  html.light [class*="bg-brand-500/10"],
+  html.light [class*="bg-brand-500/15"],
+  html.light [class*="bg-brand-500/20"] {
+    background-color: #ecfdf5 !important;
+    border-color: #a7f3d0 !important;
+    color: #047857 !important;
+  }
+
+  html.light [class*="bg-amber-500/10"],
+  html.light [class*="bg-amber-500/15"],
+  html.light [class*="bg-amber-500/20"] {
+    background-color: #fffbeb !important;
+    border-color: #fde68a !important;
+    color: #92400e !important;
+  }
+
+  html.light [class*="bg-emerald-500/10"],
+  html.light [class*="bg-emerald-500/15"],
+  html.light [class*="bg-emerald-500/20"] {
+    background-color: #ecfdf5 !important;
+    border-color: #a7f3d0 !important;
+    color: #047857 !important;
+  }
+
+  html.light [class*="bg-rose-500/10"],
+  html.light [class*="bg-rose-500/15"],
+  html.light [class*="bg-rose-500/20"] {
+    background-color: #fff1f2 !important;
+    border-color: #fecdd3 !important;
+    color: #be123c !important;
+  }
+
+  html.light [class*="bg-sky-500/10"],
+  html.light [class*="bg-sky-500/15"],
+  html.light [class*="bg-sky-500/20"] {
+    background-color: #f0f9ff !important;
+    border-color: #bae6fd !important;
+    color: #0369a1 !important;
+  }
+
+  /* Inputs, selects, and textareas */
+  html.light input,
+  html.light select,
+  html.light textarea {
+    background-color: #ffffff !important;
+    border-color: #cbd5e1 !important;
+    color: #0f172a !important;
+  }
+
+  html.light input::placeholder,
+  html.light textarea::placeholder {
+    color: #94a3b8 !important;
+  }
+
+  /* Shadows for clean elevation in light mode */
+  html.light .shadow-card,
+  html.light [class*="shadow-card"] {
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05) !important;
+    border: 1px solid #e2e8f0 !important;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #3e423e;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #525852;
+}
+
+html.light ::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+}
+html.light ::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Subtle Warm Brand Accents */
+.border-subtle {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+html.light .border-subtle {
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+.surface-card {
+  background-color: rgba(23, 25, 23, 0.75);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+html.light .surface-card {
+  background-color: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.surface-card:hover {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+html.light .surface-card:hover {
+  border-color: rgba(0, 0, 0, 0.15);
+}
+
+.surface-hover {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.surface-hover:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.4);
+}
+html.light .surface-hover:hover {
+  box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.08);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

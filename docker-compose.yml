@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: careerpilot_backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DJANGO_SECRET_KEY=careerpilot-docker-dev-secret-key-32chars
+      - DEBUG=True
+      - MONGODB_URI=mongodb://mongodb:27017/careerpilot
+      - MONGODB_DATABASE=careerpilot
+      - LLM_PROVIDER=local
+      - EMBEDDING_PROVIDER=local
+    volumes:
+      - ./backend:/app
+    depends_on:
+      - mongodb
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: careerpilot_frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+  mongodb:
+    image: mongo:7.0
+    container_name: careerpilot_mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:

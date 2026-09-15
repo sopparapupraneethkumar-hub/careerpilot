@@ -1,0 +1,21 @@
+# CareerPilot .gitignore
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+media/
+staticfiles/
+*.sqlite3
+*.log
+
+# Node
+node_modules/
+dist/
+.DS_Store
+coverage/
+.local_db.json
