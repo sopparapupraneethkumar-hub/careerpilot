@@ -132,7 +132,21 @@ git remote add origin https://github.com/YOUR_USERNAME/careerpilot.git
 git push -u origin main
 ```
 
-### Step 2: Deploy Frontend on Netlify
+### Step 2: Deploy Frontend on Vercel (or Netlify)
+
+#### Option A: Deploy to Vercel (Recommended)
+1. Log in to [Vercel](https://vercel.com/) with your GitHub account.
+2. Click **"Add New..."** $\rightarrow$ **"Project"** $\rightarrow$ choose your `careerpilot` repository.
+3. Configure the build settings:
+   - **Framework Preset**: `Vite`
+   - **Root Directory**: Click "Edit" and choose `frontend` (or keep `./` since root `vercel.json` is pre-configured).
+   - **Build Command**: `npm run build`
+   - **Output Directory**: `dist`
+4. (Optional) Under **Environment Variables**, add:
+   - `VITE_API_URL` = `https://your-backend-service.onrender.com/api` (Leave empty for local proxy)
+5. Click **"Deploy"**. Vercel will build and deploy the SPA instantly, with `vercel.json` providing seamless client-side routing.
+
+#### Option B: Deploy to Netlify
 1. Log in to [Netlify](https://app.netlify.com/).
 2. Click **"Add new site"** $\rightarrow$ **"Import an existing project"** $\rightarrow$ select your GitHub repository.
 3. Configuration settings:
