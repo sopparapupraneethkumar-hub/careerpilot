@@ -224,8 +224,8 @@ def simulate_skill_acquisition(
     mock_sim_prof["skills"] = simulated_skills
 
     for job in all_jobs:
-        b_score = calculate_match_breakdown(mock_base_prof, {}, job)["overall_score"]
-        s_score = calculate_match_breakdown(mock_sim_prof, {}, job)["overall_score"]
+        b_score = calculate_match_breakdown(mock_base_prof, job)["overall_score"]
+        s_score = calculate_match_breakdown(mock_sim_prof, job)["overall_score"]
         base_matches.append(b_score)
         simulated_matches.append(s_score)
 
